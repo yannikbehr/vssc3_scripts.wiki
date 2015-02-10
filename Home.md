@@ -19,4 +19,5 @@ To get the distribution of pick delays run the following command:
     sc3vs_pick_delays.py --host your.databas.host -u username -p password --port yourdbport -d yourdbname --dbtype mysql --new -o data-output-file.txt --plotfile=data-plot.png
 
 And to get the distribution of origin creation times run the following:
+    
     vssc3_origin_creation_time.py --host your.databas.host -u username -p password --port yourdbport -d yourdbname --dbtype mysql --new -o data-output-file.npz --plotfile=data-plot.png
